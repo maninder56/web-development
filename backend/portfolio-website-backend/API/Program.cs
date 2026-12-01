@@ -37,27 +37,28 @@ builder.Services.AddRateLimitService();
 
 var app = builder.Build();
 
+if (app.Environment.IsProduction())
+{
+    app.UseForwardedHeaders(new ForwardedHeadersOptions
+    {
+        ForwardedHeaders =
+            ForwardedHeaders.XForwardedFor |
+            ForwardedHeaders.XForwardedProto |
+            ForwardedHeaders.XForwardedHost,
+    });
+}
+
+
 // Configure the HTTP request pipeline.
 if (app.Environment.IsDevelopment())
 {
     app.MapOpenApi();
 }
 
-app.UseExceptionHandler(); 
+app.UseExceptionHandler();
 
 // May need https redirection in production, but not in development. This is commented out for now.
 //app.UseHttpsRedirection();
-
-//if (app.Environment.IsProduction())
-//{
-//    app.UseForwardedHeaders(new ForwardedHeadersOptions
-//    {
-//        ForwardedHeaders =
-//            ForwardedHeaders.XForwardedFor |
-//            ForwardedHeaders.XForwardedProto |
-//            ForwardedHeaders.XForwardedHost,
-//    });
-//}
 
 app.UseRouting(); 
 
