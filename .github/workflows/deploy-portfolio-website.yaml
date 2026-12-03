@@ -52,7 +52,7 @@ jobs:
       - name: Deploy image to Azure
         uses: azure/container-apps-deploy-action@v2
         with:
-          containerAppName: portfolio-website
+          containerAppName: portfolio-website-vnet
           resourceGroup: PortfolioWebsitesResourceGoup
           imageToDeploy: ${{ secrets.DOCKERHUB_USERNAME }}/portfolio-website:${{ github.sha }}
           targetPort: 3001
