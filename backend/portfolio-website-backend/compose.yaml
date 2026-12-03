@@ -5,8 +5,8 @@ services:
       context: . 
       dockerfile: Dockerfile
 
-    image: portfolio-api:prod
-    container_name: portfolio-api-prod
+    image: portfolio-website-api:prod
+    container_name: portfolio-website-api-prod
 
     ports:
       - "4001:4001"
@@ -26,8 +26,8 @@ services:
       context: .
       dockerfile: Dockerfile.dev
 
-    image: portfolio-api:dev
-    container_name: portfolio-api-dev
+    image: portfolio-website-api:dev
+    container_name: portfolio-website-api-dev
 
     ports:
       - "4000:4000"
