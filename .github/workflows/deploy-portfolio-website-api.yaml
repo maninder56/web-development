@@ -1,5 +1,3 @@
-# currenlty it's an incomplete file
-
 name: Deploy Portfolio website API to Azure
 
 on:
@@ -7,8 +5,7 @@ on:
     branches:
       - main
     paths:
-      - 'backend/portfolio-website-backend/API/**'
-      - 'backend/portfolio-website-backend/DatabaseContext/**'
+      - 'backend/portfolio-website-backend/**'
       - '.github/workflows/deploy-portfolio-website-api.yml'
 
 permissions:
@@ -38,7 +35,8 @@ jobs:
       - name: Build and push image
         uses: docker/build-push-action@v6
         with: 
-          context: ./backend/portfolio-website-backend/API
+          context: ./backend/portfolio-website-backend
+          file: ./backend/portfolio-website-backend/Dockerfile
           push: true
           tags: | 
             ${{ secrets.DOCKERHUB_USERNAME }}/portfolio-website-api:${{ github.sha }}
@@ -53,7 +51,7 @@ jobs:
       - name: Deploy image to Azure
         uses: azure/container-apps-deploy-action@v2
         with:
-          containerAppName: portfolio-website-api
+          containerAppName: portfolio-website-api-vnet
           resourceGroup: PortfolioWebsitesResourceGoup
           imageToDeploy: ${{ secrets.DOCKERHUB_USERNAME }}/portfolio-website-api:${{ github.sha }}
 
