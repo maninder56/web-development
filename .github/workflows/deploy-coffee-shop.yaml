@@ -6,7 +6,7 @@ on:
       - main
     paths:
       - 'frontend/coffee-shop/**'
-      - '.github/workflows/deploy-coffee-shop.yml'
+      - '.github/workflows/deploy-coffee-shop.yaml'
 
 permissions:
   contents: read

@@ -6,7 +6,7 @@ on:
       - main
     paths:
       - 'backend/portfolio-website-backend/**'
-      - '.github/workflows/deploy-portfolio-website-api.yml'
+      - '.github/workflows/deploy-portfolio-website-api.yaml'
 
 permissions:
   contents: read
