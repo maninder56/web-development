@@ -31,7 +31,7 @@ public class HealthController : ControllerBase
     }
 
 
-    [HttpGet("/")]
+    [HttpGet("/api")]
     public async Task<IActionResult> HelloAPI()
     {
         return Ok(new { message = "Hello from the API!" });
