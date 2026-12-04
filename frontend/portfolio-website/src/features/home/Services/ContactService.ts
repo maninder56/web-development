@@ -1,7 +1,7 @@
 import { ApiFetchRequest } from "@/Services/ApiRequest";
 import { ApiErrorFromStatusCode, ApiRequestFailed, ApiRequestSuccessfull } from "@/Utilities/ApiUtilities";
 
-const contactRoute = 'contact'; 
+const contactRoute = '/contact'; 
 
 
 export async function SendNewMessageRequest(data: {
