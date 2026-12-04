@@ -11,7 +11,6 @@ import FloadingNavigation from '@/components/floatingNavigation';
 export default function Home() {
   return (
     <div className='mt-20'>
-      <h1 className='text-2xl'>Test case</h1>
       <FloadingNavigation />
       <div className='m-2 sm:m-4 sm:mt-30'>
         <section id='home' className='w-full max-w-5xl m-auto scroll-mt-50'>
