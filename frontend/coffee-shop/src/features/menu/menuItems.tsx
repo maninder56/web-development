@@ -8,6 +8,8 @@ const GBP = new Intl.NumberFormat('en-GB', {
     currency: 'GBP', 
 }); 
 
+const baseRoute = '/coffee-shop';
+
 const itemArray: {
   id: MenuNavigationSection;
   sectionTitle: string;
@@ -28,41 +30,40 @@ const itemArray: {
         id: 1,
         name: 'Caramel Latte',
         price: 4.5,
-        imageUrl: '/pictures/products/Caramel_Latte.jpg',
+        imageUrl: `${baseRoute}/pictures/products/Caramel_Latte.jpg`,
       },
       {
         id: 2,
         name: 'Americano',
         price: 3.5,
-        imageUrl: '/pictures/products/Americano.jpg',
+        imageUrl: `${baseRoute}/pictures/products/Americano.jpg`,
       },
       {
         id: 3,
         name: 'Cappuccino',
         price: 4.25,
-        imageUrl: '/pictures/products/Cappuccino.jpg',
+        imageUrl: `${baseRoute}/pictures/products/Cappuccino.jpg`,
       },
       {
         id: 4,
         name: 'Flat White',
         price: 4.25,
-        imageUrl: '/pictures/products/Flat_White.jpg',
+        imageUrl: `${baseRoute}/pictures/products/Flat_White.jpg`,
       },
       {
         id: 5,
         name: 'Caffè Latte',
         price: 4.25,
-        imageUrl: '/pictures/products/Caffè_Latte.jpg',
+        imageUrl: `${baseRoute}/pictures/products/Caffè_Latte.jpg`,
       },
       {
         id: 6,
         name: 'Mocha',
         price: 4.5,
-        imageUrl: '/pictures/products/Mocha.jpg',
+        imageUrl: `${baseRoute}/pictures/products/Mocha.jpg`,
       },
     ],
   },
-
   {
     id: 'freshBakes',
     sectionTitle: 'Fresh bakes',
@@ -72,35 +73,34 @@ const itemArray: {
         id: 1,
         name: 'Butter Croissant',
         price: 2.75,
-        imageUrl: '/pictures/products/Butter_Croissant.jpg',
+        imageUrl: `${baseRoute}/pictures/products/Butter_Croissant.jpg`,
       },
       {
         id: 2,
         name: 'Chocolate Fudge Cake',
         price: 4.95,
-        imageUrl: '/pictures/products/Chocolate_Fudge_Cake.jpg',
+        imageUrl: `${baseRoute}/pictures/products/Chocolate_Fudge_Cake.jpg`,
       },
       {
         id: 3,
         name: 'Blueberry Muffin',
         price: 3.25,
-        imageUrl: '/pictures/products/Blueberry_Muffin.jpg',
+        imageUrl: `${baseRoute}/pictures/products/Blueberry_Muffin.jpg`,
       },
       {
         id: 4,
         name: 'Cinnamon Roll',
         price: 3.5,
-        imageUrl: '/pictures/products/Cinnamon_Roll.jpg',
+        imageUrl: `${baseRoute}/pictures/products/Cinnamon_Roll.jpg`,
       },
       {
         id: 5,
         name: 'Banana Bread',
         price: 3.5,
-        imageUrl: '/pictures/products/Banana_Bread.jpg',
+        imageUrl: `${baseRoute}/pictures/products/Banana_Bread.jpg`,
       },
     ],
   },
-
   {
     id: 'littleBites',
     sectionTitle: 'Little bites',
@@ -110,23 +110,22 @@ const itemArray: {
         id: 1,
         name: 'Avocado Toast',
         price: 7.95,
-        imageUrl: '/pictures/products/Avocado_Toast.jpg',
+        imageUrl: `${baseRoute}/pictures/products/Avocado_Toast.jpg`,
       },
       {
         id: 2,
         name: 'Granola & Yogurt',
         price: 6.95,
-        imageUrl: '/pictures/products/Granola&Yogurt.jpg',
+        imageUrl: `${baseRoute}/pictures/products/Granola&Yogurt.jpg`,
       },
       {
         id: 3,
         name: 'Ham & Cheese Toastie',
         price: 8.5,
-        imageUrl: '/pictures/products/Ham&Cheese_Toastie.jpg',
+        imageUrl: `${baseRoute}/pictures/products/Ham&Cheese_Toastie.jpg`,
       },
     ],
   },
-
   {
     id: 'cold&Refreshing',
     sectionTitle: 'Cold & Refreshing',
@@ -136,31 +135,31 @@ const itemArray: {
         id: 1,
         name: 'Iced Vanilla Latte',
         price: 4.5,
-        imageUrl: '/pictures/products/Iced_Vanilla_Latte.jpg',
+        imageUrl: `${baseRoute}/pictures/products/Iced_Vanilla_Latte.jpg`,
       },
       {
         id: 2,
         name: 'Iced Americano',
         price: 3.75,
-        imageUrl: '/pictures/products/Iced_Americano.jpg',
+        imageUrl: `${baseRoute}/pictures/products/Iced_Americano.jpg`,
       },
       {
         id: 3,
         name: 'Cold Brew',
         price: 4.25,
-        imageUrl: '/pictures/products/Cold_Brew.jpg',
+        imageUrl: `${baseRoute}/pictures/products/Cold_Brew.jpg`,
       },
       {
         id: 4,
         name: 'Berry Lemonade',
         price: 4.5,
-        imageUrl: '/pictures/products/Berry_Lemonade.jpg',
+        imageUrl: `${baseRoute}/pictures/products/Berry_Lemonade.jpg`,
       },
       {
         id: 5,
         name: 'Iced Matcha',
         price: 4.75,
-        imageUrl: '/pictures/products/Iced_Matcha.jpg',
+        imageUrl: `${baseRoute}/pictures/products/Iced_Matcha.jpg`,
       },
     ],
   },

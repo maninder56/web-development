@@ -7,6 +7,8 @@ import FavouriteCoffeeCards from '@/features/home/favouriteCoffeeCards';
 import '@/styles/variables.css'; 
 import Image from 'next/image';
 
+const baseRoute = '/coffee-shop'; 
+
 export default function Home() {
   return (
     <div className='m-1 mt-4 sm:m-4 md:m-8 transition-[margin] duration-500 ease-in-out'>
@@ -33,7 +35,7 @@ export default function Home() {
             transition-all duration-500 ease-in-out
             rounded-xl sm:rounded-2xl 
           `} 
-            src={'/pictures/coffeeCup.avif'} loading='eager' width={1287} height={1931} alt='Coffee picture' />
+            src={`${baseRoute}/pictures/coffeeCup.avif`} loading='eager' width={1287} height={1931} alt='Coffee picture' />
         </div>
         <CoffeeInfoCards />
       </section>

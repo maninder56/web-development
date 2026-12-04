@@ -1,6 +1,7 @@
 import PrimaryLinkButton from '@/components/ui/primaryLinkButton';
 import Image from 'next/image';
 
+const baseRoute = '/coffee-shop'; 
 
 export default function About() {
     return (
@@ -16,7 +17,7 @@ export default function About() {
                         </div>
                 </div>
                 </div>
-                <Image src={'/pictures/insideShop/shopCounter.jpg'} alt={'shop counter'} width={5128} height={3045}
+                <Image src={`${baseRoute}/pictures/insideShop/shopCounter.jpg`} alt={'shop counter'} width={5128} height={3045}
                     className='h-130 sm:h-150 lg:h-170 xl:h-200 w-full object-cover'
                 />
             </section>
@@ -24,7 +25,7 @@ export default function About() {
                 <div className='m-1 sm:m-4 md:m-8 max-w-5xl'>
                     <h2 className='font-heading text-4xl md:text-5xl text-text-primary mb-5 lg:mb-10 text-center'>How It Started</h2>
                     <div className='flex flex-col lg:flex-row justify-between gap-10'>
-                        <Image src={'/pictures/insideShop/inside-shop-about-page.jpg'} alt={'shop lights'} width={1228} height={982}
+                        <Image src={`${baseRoute}/pictures/insideShop/inside-shop-about-page.jpg`} alt={'shop lights'} width={1228} height={982}
                             className='h-80 sm:h-100 w-full object-cover rounded-2xl'
                         />
                         <div className='text-center lg:text-start m-auto'>

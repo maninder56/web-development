@@ -1,6 +1,6 @@
-
-
 import PrimaryLinkButton from '@/components/ui/primaryLinkButton';
+
+const baseRoute = '/coffee-shop'; 
 
 export default function NotFound() {
   return (
@@ -17,7 +17,7 @@ export default function NotFound() {
 
         <div className='mt-8 flex justify-center'>
           <PrimaryLinkButton
-            href={'/'}
+            href={`${baseRoute}/`}
           >
             <span>Back to Home</span>
           </PrimaryLinkButton>

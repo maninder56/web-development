@@ -5,42 +5,44 @@ import Image from 'next/image';
 import { useEffect, useState } from 'react';
 import { AnimatePresence, motion } from 'motion/react'
 
+const baseRoute = '/coffee-shop';
+
 const reviewArray: {
-    id: number; 
-    name: string; 
-    review: string; 
-    imageId: number; 
-    imageUrl: string
+    id: number;
+    name: string;
+    review: string;
+    imageId: number;
+    imageUrl: string;
 }[] = [
     {
         id: 1,
         name: 'Sarah Johnson',
         review: 'Absolutely loved my experience! The quality was excellent and everything arrived exactly as described. I\'ll definitely be ordering again.',
-        imageId: 10, 
-        imageUrl: '/pictures/customerReview/review_one.png'
+        imageId: 10,
+        imageUrl: `${baseRoute}/pictures/customerReview/review_one.png`
     },
     {
         id: 2,
         name: 'Michael Thompson',
         review: 'Great service from start to finish. The product exceeded my expectations and the delivery was surprisingly quick.',
-        imageId: 20, 
-        imageUrl: '/pictures/customerReview/review_two.png'
+        imageId: 20,
+        imageUrl: `${baseRoute}/pictures/customerReview/review_two.png`
     },
     {
         id: 3,
         name: 'Emily Davis',
         review: 'I\'m really impressed with the quality. It looks even better in person and feels very well made. Highly recommended!',
-        imageId: 30, 
-        imageUrl: '/pictures/customerReview/review_three.png'
+        imageId: 30,
+        imageUrl: `${baseRoute}/pictures/customerReview/review_three.png`
     },
     {
         id: 4,
         name: 'James Wilson',
         review: 'A fantastic experience overall. The website was easy to use, my order arrived on time, and the product was exactly what I wanted.',
-        imageId: 40, 
-        imageUrl: '/pictures/customerReview/review_four.png'
+        imageId: 40,
+        imageUrl: `${baseRoute}/pictures/customerReview/review_four.png`
     },
-]; 
+];
 
 
 const variants = {
