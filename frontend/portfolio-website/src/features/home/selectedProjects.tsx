@@ -46,7 +46,7 @@ const projectsList: ProjectsList = [
             in Docker and shipped through an
             automated pipeline, so updates go live
             reliably without manual steps.`,
-        WebsiteLink: '',
+        WebsiteLink: 'https://maninderportfolio.co.uk/coffee-shop',
         githubLink: 'https://github.com/maninder56/web-development/tree/main/frontend/coffee-shop',
         imageSrc: '/pictures/selectedProjects/coffeeShopProject.png'
     }, 
