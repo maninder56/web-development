@@ -37,6 +37,7 @@ jobs:
         with: 
           context: ./frontend/coffee-shop
           push: true
+          build-args: NEXT_PUBLIC_GOOGLE_MAP_API=AIzaSyDzN88dZ1dWOxd4x-Cm-XLfIFVvFPt4LPw
           tags: | 
             ${{ secrets.DOCKERHUB_USERNAME }}/coffee-shop:${{ github.sha }}
             ${{ secrets.DOCKERHUB_USERNAME }}/coffee-shop:latest 
