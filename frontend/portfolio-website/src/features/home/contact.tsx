@@ -105,7 +105,6 @@ export default function Contact() {
                     className='max-w-xl m-auto w-full'
                     onSubmit={handleFormSubmit}
                 >
-                    <span className='text-center text-xl mb-2 block'>{messageSent ? 'Message sent successfully!' : ''}</span>
                     <div className='m-2 flex flex-col'>
                         <label 
                             htmlFor='name'
@@ -181,6 +180,7 @@ export default function Contact() {
                         <span className='ml-4 text-base text-red-500'>{fieldErrors.message}</span>
                     </div>
                     <p className='font-body text-base text-center'>I&apos;ll only use your details to reply to your message.</p>
+                    <span className='text-center text-xl mt-2 block'>{messageSent ? 'Message sent successfully!' : ''}</span>
                     <SecondaryButton className='m-auto mt-5' disabled={buttonDisabled}>
                         <span>Send Message</span>
                     </SecondaryButton>
