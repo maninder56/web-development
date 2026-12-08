@@ -1,7 +1,7 @@
 import PrimaryLinkButton from '@/components/ui/primaryLinkButton';
 import Image from 'next/image';
+import { baseRoute } from '@/config/routes';
 
-const baseRoute = '/coffee-shop'; 
 
 export default function About() {
     return (

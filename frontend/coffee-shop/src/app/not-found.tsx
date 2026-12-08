@@ -1,6 +1,6 @@
 import PrimaryLinkButton from '@/components/ui/primaryLinkButton';
+import { baseRoute } from '@/config/routes';
 
-const baseRoute = '/coffee-shop'; 
 
 export default function NotFound() {
   return (

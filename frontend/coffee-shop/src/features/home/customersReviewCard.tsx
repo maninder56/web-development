@@ -4,8 +4,7 @@ import PrimaryButton from '@/components/ui/primaryButton';
 import Image from 'next/image';
 import { useEffect, useState } from 'react';
 import { AnimatePresence, motion } from 'motion/react'
-
-const baseRoute = '/coffee-shop';
+import { baseRoute } from '@/config/routes';
 
 const reviewArray: {
     id: number;

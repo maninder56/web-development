@@ -2,13 +2,13 @@
 
 import { MenuNavigationSection } from '@/components/types/componentTypes';
 import Image from 'next/image';
+import { baseRoute } from '@/config/routes';
 
 const GBP = new Intl.NumberFormat('en-GB', {
     style: 'currency', 
     currency: 'GBP', 
 }); 
 
-const baseRoute = '/coffee-shop';
 
 const itemArray: {
   id: MenuNavigationSection;

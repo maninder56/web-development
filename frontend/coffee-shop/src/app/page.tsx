@@ -6,8 +6,7 @@ import CustomersReviewCard from '@/features/home/customersReviewCard';
 import FavouriteCoffeeCards from '@/features/home/favouriteCoffeeCards';
 import '@/styles/variables.css'; 
 import Image from 'next/image';
-
-const baseRoute = '/coffee-shop'; 
+import { baseRoute } from '@/config/routes';
 
 export default function Home() {
   return (
