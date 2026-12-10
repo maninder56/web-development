@@ -9,7 +9,7 @@ using Microsoft.EntityFrameworkCore;
 
 namespace API.Controllers; 
 
-[Route("api/[controller]")]
+[Route("[controller]")]
 [ApiController]
 [EnableRateLimiting("ContactRateLimit")]
 public class ContactController : ControllerBase
