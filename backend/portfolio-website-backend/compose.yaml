@@ -35,7 +35,7 @@ services:
     environment:
       ASPNETCORE_Kestrel__Certificates__Default__Path: "/src/API/certificates/localhost.pem"
       ASPNETCORE_Kestrel__Certificates__Default__KeyPath: "/src/API/certificates/localhost-key.pem"
-      ConnectionStrings__DefaultConnection: "Server=host.docker.internal;port=3306;database=portfolio_db;user=developer;password={DB_PASSWORD}"
+      ConnectionStrings__DefaultConnection: "Server=host.docker.internal;port=3306;database=portfolio_db;user=developer;password=${DB_PASSWORD}"
       EmailSettings__SenderPassword: "${EmailSenderPassword}"
 
     volumes:

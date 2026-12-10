@@ -5,17 +5,15 @@ USE portfolio_db;
 SHOW TABLES;
 
 
-
 -- Table column Info
 
 SHOW COLUMNS
 FROM messages;
 
 
-
 --  Table data
 
--- SELECT * FROM ;
+SELECT * FROM messages;
 
 
 
