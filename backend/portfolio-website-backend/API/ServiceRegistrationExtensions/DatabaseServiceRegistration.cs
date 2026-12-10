@@ -12,7 +12,7 @@ public static class DatabaseServiceRegistration
             ?? throw new InvalidOperationException("Connection string 'DefaultConnection' not found.");
 
         services.AddDbContext<PortfolioContext>(options =>
-            options.UseSqlServer(connectionString));
+            options.UseMySql(connectionString, ServerVersion.AutoDetect(connectionString)));
 
         services.AddScoped<IContactRepository, ContactRepository>();
 

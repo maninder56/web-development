@@ -7,7 +7,7 @@ using System.Text;
 
 namespace DatabaseContext;
 
-[Table("Messages")]
+[Table("messages")]
 public class Message
 {
     [Key]
