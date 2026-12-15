@@ -1,12 +1,12 @@
 services:
   api-prod:
-    image: maninder56/portfolio-website-api:latest
+    image: maninder56/portfolio-website-api:${IMAGE_TAG:-latest}
     container_name: portfolio-website-api-prod
 
     restart: unless-stopped
 
     ports:
-      - "4001:4001"
+      - "127.0.0.1:4001:4001"
 
     environment:
       ASPNETCORE_ENVIRONMENT: Production

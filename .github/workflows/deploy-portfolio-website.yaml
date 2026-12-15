@@ -38,7 +38,7 @@ jobs:
           context: ./frontend/portfolio-website
           push: true
           build-args: | 
-            NEXT_PUBLIC_APIURL=/api
+            NEXT_PUBLIC_APIURL=https://api.maninderportfolio.co.uk
           tags: | 
             ${{ secrets.DOCKERHUB_USERNAME }}/portfolio-website:${{ github.sha }}
             ${{ secrets.DOCKERHUB_USERNAME }}/portfolio-website:latest 
