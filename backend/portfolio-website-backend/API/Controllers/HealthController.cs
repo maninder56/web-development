@@ -4,7 +4,7 @@ using Microsoft.Extensions.Diagnostics.HealthChecks;
 
 namespace API.Controllers; 
 
-[Route("api/[controller]")]
+[Route("[controller]")]
 [ApiController]
 public class HealthController : ControllerBase
 {

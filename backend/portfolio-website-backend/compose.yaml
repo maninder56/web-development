@@ -1,25 +1,22 @@
 services:
-# Production API needs further improvements to be ready for production, so for now we will just use the dev version
   api-prod:
-    build:
-      context: . 
-      dockerfile: Dockerfile
-
-    image: portfolio-website-api:prod
+    image: maninder56/portfolio-website-api:latest
     container_name: portfolio-website-api-prod
+
+    restart: unless-stopped
 
     ports:
       - "4001:4001"
 
-    # environments and volumes in the production needs to be changed when deplyed to cloud
     environment:
-      ASPNETCORE_Kestrel__Certificates__Default__Path: "/src/API/certificates/localhost.pem"
-      ASPNETCORE_Kestrel__Certificates__Default__KeyPath: "/src/API/certificates/localhost-key.pem"
-      ConnectionStrings__DefaultConnection: "Server=host.docker.internal,1433;Database=PortfolioDb;User Id=developer;Password=${DB_PASSWORD};Encrypt=True;TrustServerCertificate=True;"
+      ASPNETCORE_ENVIRONMENT: Production
+      ConnectionStrings__DefaultConnection: "Server=host.docker.internal;port=3306;database=portfolio_db;user=portfolio_api;password=${DB_PASSWORD}"
       EmailSettings__SenderPassword: "${EmailSenderPassword}"
 
-    volumes:
-      - ./API/certificates:/src/API/certificates:ro
+    extra_hosts:
+      - "host.docker.internal:host-gateway"
+
+
 
   api-dev:
     build:
@@ -35,7 +32,7 @@ services:
     environment:
       ASPNETCORE_Kestrel__Certificates__Default__Path: "/src/API/certificates/localhost.pem"
       ASPNETCORE_Kestrel__Certificates__Default__KeyPath: "/src/API/certificates/localhost-key.pem"
-      ConnectionStrings__DefaultConnection: "Server=host.docker.internal,1433;Database=PortfolioDb;User Id=developer;Password=${DB_PASSWORD};Encrypt=True;TrustServerCertificate=True;"
+      ConnectionStrings__DefaultConnection: "Server=host.docker.internal;port=3306;database=portfolio_db;user=developer;password=${DB_PASSWORD}"
       EmailSettings__SenderPassword: "${EmailSenderPassword}"
 
     volumes:
