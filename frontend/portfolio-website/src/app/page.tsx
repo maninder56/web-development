@@ -12,6 +12,7 @@ export default function Home() {
   return (
     <div className='mt-20'>
       <FloadingNavigation />
+      <div className='text-lg font-bold text-text-primary'>this is a test</div>
       <div className='m-2 sm:m-4 sm:mt-30'>
         <section id='home' className='w-full max-w-5xl m-auto scroll-mt-50'>
           <header className={`
