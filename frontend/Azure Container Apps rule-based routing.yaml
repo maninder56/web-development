@@ -1,0 +1,21 @@
+customDomains:
+  - name: "maninderportfolio.co.uk"
+    bindingType: "Auto"
+
+  - name: "www.maninderportfolio.co.uk"
+    bindingType: "Auto"
+
+rules:
+  - description: "Route CoffeeShop requests to CoffeeShop frontend"
+    routes:
+      - match:
+          pathSeparatedPrefix: "/coffee-shop"
+    targets:
+      - containerApp: "coffee-shop"
+
+  - description: "Route all other requests to portfolio frontend"
+    routes:
+      - match:
+          prefix: "/"
+    targets:
+      - containerApp: "portfolio-website"
