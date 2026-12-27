@@ -19,7 +19,7 @@ export default function Home() {
             font-heading text-end text-[13vw] lg:text-[130px] text-text-primary 
             `}
           >
-            <span>Akashdeep</span>
+            <span>Maninder</span>
             <span>Singh</span>
           </header>
           <div className='mt-5 max-w-sm sm:mt-2'>
